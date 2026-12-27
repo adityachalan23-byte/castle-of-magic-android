@@ -1,5 +1,5 @@
 Manifest-Version: 1.0
-MIDlet-1: Midlet Port Sample, , com.example.porting.HelloMidlet
+MIDlet-1: Castle of Magic, , com.example.androidlet.castle_of_magic
 MIDlet-Name: Castle of Magic
 MIDlet-Vendor: woesss
 MIDlet-Version: 1.0.0
