@@ -20,20 +20,11 @@ jobs:
       - name: Grant gradlew execute permission
         run: chmod +x ./gradlew
 
-      - name: Build debug APK
-        run: ./gradlew assembleDebug
-
-      - name: Upload APK artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: j2me-loader-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
-
       - name: Build midlet debug APK
         run: ./gradlew assembleMidletDebug
 
-      - name: Upload APK artifact
+      - name: Upload midlet APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: castle-of-magic-midlet-apk
-          path: app/build/outputs/apk/**/*.apk
+          path: app/build/outputs/apk/midlet/debug/*.apk
