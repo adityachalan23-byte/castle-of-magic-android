@@ -1,7 +1,8 @@
 Manifest-Version: 1.0
-MIDlet-1: Castle of Magic, , com.example.androidlet.castle_of_magic
-MIDlet-Name: Castle of Magic
-MIDlet-Vendor: woesss
-MIDlet-Version: 1.0.0
 MicroEdition-Configuration: CLDC-1.0
+MIDlet-Name: Castle of Magic
+MIDlet-Icon: /icon.png
+MIDlet-Vendor: mob.ua
+MIDlet-1: Castle of Magic, /icon.png, GloftCAOF
+MIDlet-Version: 1.1.0
 MicroEdition-Profile: MIDP-2.0
